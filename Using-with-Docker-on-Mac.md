@@ -15,3 +15,5 @@ If you're not using SCRC's born-digital working storage, you can uncomment and u
 2. From same directory where Dockerfile is, in terminal, run `docker-compose up -d`
 3. When returned to prompt, run `docker-compose exec bdap bash`
 4. When done, in same directory, run `docker-compose stop`
+
+Note: If you're committing your .env changes to your own repository, open the .gitignore file and uncomment .env.
