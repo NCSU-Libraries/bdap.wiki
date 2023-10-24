@@ -9,3 +9,5 @@
 
 # Production usage
 coming soon
+
+Note: If you're committing your .env changes to your own repository, open the .gitignore file and uncomment .env.
