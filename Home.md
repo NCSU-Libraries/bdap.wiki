@@ -4,9 +4,9 @@ This repository includes Dockerfiles used for born-digital archival processing a
 
 # Presentations & publications
 
-Black, S., Dietz, B., & Farrell. (2023, November 16). *Virtualization for processing and accessing digital archives*. NDSA Digital Preservation (DigiPres), St. Louis, MO.
+Black, S., Dietz, B., & Farrell. (2023, November 16). *Virtualization for processing and accessing digital archives*. NDSA Digital Preservation (DigiPres), St. Louis, MO. [[slides](https://osf.io/76ejw/)]
 
-Black, S., Dietz, B., & Farrell. (2023, September 21). *Virtualization for processing and accessing digital archives*. International Conference on Digital Preservation (iPRES), Urbana-Champaign, IL.
+Black, S., Dietz, B., & Farrell. (2023, September 21). *Virtualization for processing and accessing digital archives*. International Conference on Digital Preservation (iPRES), Urbana-Champaign, IL. https://hdl.handle.net/2142/121116
 
 Black, S., Dietz, B., & Farrell. (2022, July 12). *Virtual Computing for Digital Special Collections*. Triangle Research Libraries Network (TRLN) Annual Meeting. [[slides](https://docs.google.com/presentation/d/1Lxka4dweKIBON3ctx7zzbrfsO0yVGMP7WKAPW-59PKk)]
 
