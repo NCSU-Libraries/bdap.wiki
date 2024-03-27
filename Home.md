@@ -2,7 +2,7 @@ Welcome to the bdap wiki!
 
 This repository includes Dockerfiles used for born-digital archival processing at NC State University Libraries.
 
-#Instructions
+# Instructions
 
 - [Mac](https://github.com/NCSU-Libraries/bdap/wiki/Using-with-Docker-on-Mac)
 - [Windows](https://github.com/NCSU-Libraries/bdap/wiki/Using-with-Docker-on-Windows)
