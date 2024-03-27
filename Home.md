@@ -2,6 +2,12 @@ Welcome to the bdap wiki!
 
 This repository includes Dockerfiles used for born-digital archival processing at NC State University Libraries.
 
+#Instructions
+
+- [Mac](https://github.com/NCSU-Libraries/bdap/wiki/Using-with-Docker-on-Mac)
+- [Windows](https://github.com/NCSU-Libraries/bdap/wiki/Using-with-Docker-on-Windows)
+- [Red Hat Enterprise Linux](https://github.com/NCSU-Libraries/bdap/wiki/Using-with-podman-on-RHEL8)
+
 # Presentations & publications
 
 Black, S., Dietz, B., & Farrell. (2023, November 16). *Virtualization for processing and accessing digital archives*. NDSA Digital Preservation (DigiPres), St. Louis, MO. [[slides](https://osf.io/76ejw/)]
