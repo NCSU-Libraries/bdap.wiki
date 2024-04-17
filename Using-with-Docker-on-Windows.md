@@ -2,11 +2,11 @@
 1. Make sure Docker Desktop is installed and running.
 2. In Powershell, change the current working directory to where you'd like the cloned directory: `cd $HOME\Documents`
 3. Run `git clone https://github.ncsu.edu/bjdietz/bdap.git; cd bdap`
-4. Run `docker build --build-arg USERNAME=$([System.Environment]::UserName) -t focal:bdap .`
+4. Run `docker build --build-arg USERNAME=$([System.Environment]::UserName) -t ubuntu:bdap .`
 5. Wait for image to build.
 
 # Basic usage
-1. After you've built the image, you should be able to run a command like `docker run -it --rm focal:bdap /bin/bash` to start the container and enter in a shell. The `--rm` option will remove the container once you've exited it.
+1. After you've built the image, you should be able to run a command like `docker run -it --rm ubuntu:bdap /bin/bash` to start the container and enter in a shell. The `--rm` option will remove the container once you've exited it.
 
 # Production usage
 1. Create a volume pointing to your NFS storage: `docker volume create --driver local --opt type=nfs --opt o=addr=lib-scrc-files.lib.ncsu.edu,nfsvers=4,rw,soft,nolock --opt device=:/archives/working/born_digital born-digital`
