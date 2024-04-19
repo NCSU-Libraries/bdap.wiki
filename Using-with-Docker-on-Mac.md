@@ -2,8 +2,9 @@
 1. Make sure Docker Desktop is installed and running.
 2. Change the current working directory to where you'd like the cloned directory: `cd $HOME/Documents`
 3. Run `git clone https://github.ncsu.edu/bjdietz/bdap.git && cd bdap` 
-4. Run `docker build -f Dockerfile_ubu22_amd --build-arg USERNAME=$(whoami) -t ubuntu:bdap .` 
-    - For the -f option, specify Dockerfile_ubu22_arm (based on Ubuntu 22) if you have an M1 or M2 chip.
+4. Depending on your chip architecture, run one of the two following `build` commands:
+    - AMD: `docker build -f Dockerfile_ubu22_amd --build-arg USERNAME=$(whoami) -t ubuntu:bdap .` 
+    - ARM: `docker build -f Dockerfile_ubu22_arm --build-arg USERNAME=$(whoami) -t ubuntu:bdap .` 
     - To edit GROUPNAME, pass the value using --build-arg.
 5. Wait for image to build.
 
