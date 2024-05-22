@@ -2,7 +2,7 @@
 1. Make sure Docker Desktop is installed and running.
 2. In Powershell, change the current working directory to where you'd like the cloned directory: `cd $HOME\Documents`
 3. Run `git clone https://github.ncsu.edu/bjdietz/bdap.git; cd bdap`
-4. Run `docker build --build-arg USERNAME=$([System.Environment]::UserName) -t ubuntu:bdap .`
+4. Run `docker build -f Dockerfile_ubu22_amd --build-arg USERNAME=$([System.Environment]::UserName) -t ubuntu:bdap .`
 5. Wait for image to build.
 
 # Basic usage
