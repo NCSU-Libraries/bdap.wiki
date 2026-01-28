@@ -6,7 +6,7 @@ This repository includes Dockerfiles used for born-digital archival processing a
 
 - [Mac](https://github.com/NCSU-Libraries/bdap/wiki/Using-with-Docker-on-Mac)
 - [Windows](https://github.com/NCSU-Libraries/bdap/wiki/Using-with-Docker-on-Windows)
-- [Red Hat Enterprise Linux](https://github.com/NCSU-Libraries/bdap/wiki/Using-with-podman-on-RHEL8)
+- [Red Hat Enterprise Linux](https://github.com/NCSU-Libraries/bdap/wiki/Using-with-podman-on-RHEL9)
 
 # Presentations & publications
 
